@@ -1,4 +1,3 @@
 <div align="center">
-  <h1>Pwn</h1>
-  <p>@YOUSOL<br>@gaeha</p> 
+  우리의 영향을 세계에 포함시키다.
 </div>
